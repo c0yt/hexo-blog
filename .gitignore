@@ -9,3 +9,10 @@ _multiconfig.yml
 package-lock.json
 push.py
 sitemap_backup.xml
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
